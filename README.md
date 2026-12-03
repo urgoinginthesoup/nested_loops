@@ -1,2 +1,1 @@
-# nested_loops
-submission
+just click on the grid
